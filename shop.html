@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | Jay Agricultural Product</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=DM+Serif+Display&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top of the page: logo and menu -->
+  <header class="site-header">
+    <a class="logo" href="index.html">Jay Agricultural Product</a>
+    <button type="button" class="menu-button" aria-expanded="false">Menu</button>
+    <nav>
+      <a href="shop.html">Shop</a>
+      <a href="farmers.html">Farmers</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Headline section (often called the "hero") -->
+  <main>
+    </section>
+<section class="products">
+  <h1>Shop the harvest</h1>
+  <p>Items in basket: <strong id="count">0</strong></p>
+  <div class="filters">
+    <button type="button" data-filter="all">All</button>
+    <button type="button" data-filter="produce">Produce</button>
+    <button type="button" data-filter="bakery">Bakery</button>
+    <button type="button" data-filter="eggs">Eggs</button>
+  </div>
+  <div class="farm-grid">
+    <article class="product" data-type="produce">
+      <img src="images/pepper.jpg" alt="Fresh pepper">
+      <h3>Fresh Pepper</h3>
+      <p>Le 20</p>
+      <button type="button" class="add">Add to basket</button>
+      <button type="button" class="heart" aria-label="Favourite" aria-pressed="false">♡</button>
+    </article>
+    <article class="product" data-type="produce">
+      <img src="images/potato.jpg" alt="Sweet potatoes">
+      <h3>Sweet Potatoes</h3>
+      <p>Le 30</p>
+      <button type="button" class="add">Add to basket</button>
+      <button type="button" class="heart" aria-label="Favourite" aria-pressed="false">♡</button>
+    </article>
+    <article class="product" data-type="bakery">
+      <img src="images/loaf.jpg" alt="Bread loaf">
+      <h3>Country Bread</h3>
+      <p>Le 15</p>
+      <button type="button" class="add">Add to basket</button>
+      <button type="button" class="heart" aria-label="Favourite" aria-pressed="false">♡</button>
+    </article>
+    <article class="product" data-type="eggs">
+      <img src="images/tray.jpg" alt="Tray of eggs">
+      <h3>Farm Eggs</h3>
+      <p>Le 90</p>
+      <button type="button" class="add">Add to basket</button>
+      <button type="button" class="heart" aria-label="Favourite" aria-pressed="false">♡</button>
+    </article>
+  </div>
+</section>
+  </main>
+<script src="script.js"></script>
+<section class="steps">
+  <h2>Fresh made simple</h2>
+  <p>Order online. Meet local food halfway.</p>
+  <ol class="farm-grid">
+    <li>
+      <h3>1. Build your basket</h3>
+      <p>Choose what you need from nearby farms.</p>
+    </li>
+    <li>
+      <h3>2. Farmers harvest</h3>
+      <p>Your food is picked and packed fresh.</p>
+    </li>
+    <li>
+      <h3>3. We bring it home</h3>
+      <p>We deliver it to your neighbourhood.</p>
+    </li>
+  </ol>
+
+  <div class="weekly">
+    <h2>Let the season choose for you.</h2>
+    <p>A weekly box of the best produce from several nearby farms.</p>
+    <p><strong>Le 200 per week</strong></p>
+    <a class="button" href="how-it-works.html">Choose your box</a>
+  </div>
+</section>
+<section class="reviews">
+  <h2>A market people trust</h2>
+  <p>Sample reviews for this student project.</p>
+  <div class="farm-grid">
+    <blockquote>"The vegetables arrived very fresh."</blockquote>
+    <blockquote>"I like knowing which farm grew my food."</blockquote>
+    <blockquote>"Ordering saves me a trip to the market."</blockquote>
+  </div>
+</section>
+
+<section class="newsletter">
+  <h2>Get first pick of the week's harvest.</h2>
+  <form id="signup">
+    <label for="email">Your email</label>
+    <input type="email" id="email" required>
+    <button type="submit">Sign up</button>
+    <p id="message" role="status"></p>
+  </form>
+</section>
+</body>
+<footer>
+  <strong>Jay Agricultural Product</strong>
+  <p>A closer way to feed your family and your community.</p>
+  <p><a href="about.html">About</a> | <a href="contact.html">Contact</a></p>
+</footer>
+</html>
