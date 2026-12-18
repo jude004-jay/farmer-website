@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account | Jay Agricultural Product</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=DM+Serif+Display&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top of the page: logo and menu -->
+  <header class="site-header">
+    <a class="logo" href="index.html">Jay Agricultural Product</a>
+    <nav>
+      <a href="shop.html">Shop</a>
+      <a href="farmers.html">Farmers</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="account.html" class="account-link">Log in</a>
+      <button type="button" class="menu-button" aria-expanded="false">Menu</button>
+    </nav>
+  </header>
+
+  <!-- Headline section (often called the "hero") -->
+  <main>
+   <section class="account">
+  <h1>Your account</h1>
+  <div class="tabs">
+    <button type="button" id="tab-login">Log in</button>
+    <button type="button" id="tab-signup">Sign up</button>
+  </div>
+
+  <form id="login-form" novalidate>
+    <label for="login-email">Email</label>
+    <input type="email" id="login-email">
+    <label for="login-password">Password</label>
+    <input type="password" id="login-password">
+    <p class="form-error" role="alert"></p>
+    <button type="submit">Log in</button>
+  </form>
+
+  <form id="signup-form" hidden novalidate>
+    <label for="signup-name">Your name</label>
+    <input type="text" id="signup-name">
+    <label for="signup-email">Email</label>
+    <input type="email" id="signup-email">
+    <label for="signup-password">Password (at least 6 characters)</label>
+    <input type="password" id="signup-password">
+    <label for="signup-confirm">Confirm password</label>
+    <input type="password" id="signup-confirm">
+    <p class="form-error" role="alert"></p>
+    <button type="submit">Create account</button>
+  </form>
+
+  <div id="welcome" hidden>
+    <h2 id="welcome-text"></h2>
+    <button type="button" id="logout">Log out</button>
+  </div>
+</section>
+  </main>
+<script src="script.js"></script>
+<section class="steps">
+  <h2>Fresh made simple</h2>
+  <p>Order online. Meet local food halfway.</p>
+  <ol class="farm-grid">
+    <li>
+      <h3>1. Build your basket</h3>
+      <p>Choose what you need from nearby farms.</p>
+    </li>
+    <li>
+      <h3>2. Farmers harvest</h3>
+      <p>Your food is picked and packed fresh.</p>
+    </li>
+    <li>
+      <h3>3. We bring it home</h3>
+      <p>We deliver it to your neighbourhood.</p>
+    </li>
+  </ol>
+
+  <div class="weekly">
+    <h2>Let the season choose for you.</h2>
+    <p>A weekly box of the best produce from several nearby farms.</p>
+    <p><strong>Le 200 per week</strong></p>
+    <a class="button" href="how-it-works.html">Choose your box</a>
+  </div>
+</section>
+<section class="reviews">
+  <h2>A market people trust</h2>
+  <p>Sample reviews for this student project.</p>
+  <div class="farm-grid">
+    <blockquote>"The vegetables arrived very fresh."</blockquote>
+    <blockquote>"I like knowing which farm grew my food."</blockquote>
+    <blockquote>"Ordering saves me a trip to the market."</blockquote>
+  </div>
+</section>
+
+<section class="newsletter">
+  <h2>Get first pick of the week's harvest.</h2>
+  <form id="signup">
+    <label for="email">Your email</label>
+    <input type="email" id="email" required>
+    <button type="submit">Sign up</button>
+    <p id="message" role="status"></p>
+  </form>
+</section>
+</body>
+<footer>
+  <strong>Jay Agricultural Product</strong>
+  <p>A closer way to feed your family and your community.</p>
+  <p><a href="about.html">About</a> | <a href="contact.html">Contact</a></p>
+</footer>
+</html>
